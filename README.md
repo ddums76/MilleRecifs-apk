@@ -13,3 +13,7 @@ Chaque APK est publié automatiquement à chaque mise à jour du jeu.
 1. Ouvrir le lien ci-dessus dans Chrome sur le téléphone et télécharger le fichier.
 2. Ouvrir le fichier téléchargé ; si Android le demande, autoriser l'installation d'applications inconnues pour Chrome.
 3. Un nouvel APK s'installe par-dessus le précédent : pas besoin de désinstaller, les parties sont gardées.
+
+## Politique de confidentialité
+
+Pour la fiche Google Play : [confidentialite.html](https://ddums76.github.io/MilleRecifs-apk/confidentialite.html) (jeu hors ligne, aucune donnée collectée).
