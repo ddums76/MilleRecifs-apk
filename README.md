@@ -16,4 +16,4 @@ Chaque APK est publié automatiquement à chaque mise à jour du jeu.
 
 ## Politique de confidentialité
 
-Pour la fiche Google Play : [confidentialite.html](https://ddums76.github.io/MilleRecifs-apk/confidentialite.html) (jeu hors ligne, aucune donnée collectée).
+Pour la fiche Google Play : [confidentialite.html](https://ddums76.github.io/MilleRecifs-apk/confidentialite.html) (dont la suppression du compte en ligne : [#suppression](https://ddums76.github.io/MilleRecifs-apk/confidentialite.html#suppression)).
